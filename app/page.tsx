@@ -54,10 +54,13 @@ export default function Home() {
 
   return (
     <div className="container">
-      <header className="app-header">
-        <h1 className="app-logo">LunchLog</h1>
-        <p className="app-subtitle">美味しいランチの思い出を記録・共有するSNS</p>
-      </header>
+      <nav className="app-navbar">
+        <div className="navbar-logo-wrapper">
+          <span className="logo-emoji">🍔</span>
+          <span className="app-logo">LunchLog</span>
+        </div>
+        <span className="app-subtitle">美味しいランチの記録・共有SNS</span>
+      </nav>
 
       <main className="timeline">
         {posts.map((post) => (
